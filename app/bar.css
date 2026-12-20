@@ -1,0 +1,244 @@
+/* The bar and the sheet that opens below it. See design/COMPONENTS.md. */
+#bar {
+  border-radius: var(--radius-sheet);
+  margin: 0 auto;
+  overflow: hidden;
+  transition: width var(--motion-move) var(--ease-out);
+  width: 240px;
+}
+#command {
+  align-items: center;
+  display: flex;
+  gap: 9px;
+  height: 42px;
+  padding: 0 6px 0 7px;
+}
+#command img {
+  -webkit-app-region: drag;
+  border-radius: var(--radius-small);
+  flex: none;
+  height: 28px;
+  width: 28px;
+}
+#prompt {
+  background: none;
+  border: 0;
+  flex: 1;
+  min-width: 0;
+  outline: 0;
+  text-overflow: ellipsis;
+  user-select: text;
+}
+#prompt::placeholder {
+  color: var(--color-text-3);
+  opacity: 1;
+}
+#words {
+  flex: 1;
+  letter-spacing: -0.01em;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+#wave {
+  flex: none;
+  height: 26px;
+  width: 104px;
+}
+.listening:not(.heard) #wave {
+  flex: 1;
+}
+.heard #wave {
+  width: 56px;
+}
+.muted #words {
+  color: var(--color-stop);
+}
+#rec {
+  background: var(--color-stop);
+  border-radius: 50%;
+  flex: none;
+  height: 9px;
+  margin: 0 2px;
+  width: 9px;
+}
+/* Always in the Tab order, but it takes no room until it’s needed. */
+#gear,
+#hideBar {
+  margin-left: -9px;
+  opacity: 0;
+  overflow: hidden;
+  transition:
+    margin var(--motion-quick) var(--ease-out),
+    opacity var(--motion-quick),
+    width var(--motion-quick) var(--ease-out);
+  width: 0;
+}
+.wide #gear,
+#gear:focus-visible,
+.wide #hideBar,
+#hideBar:focus-visible {
+  margin-left: 0;
+  opacity: 1;
+  width: 30px;
+}
+#hideBar {
+  color: var(--color-text-2);
+  background: transparent;
+}
+#hideBar:hover {
+  background: var(--color-fill-hover);
+}
+#barHint {
+  display: flex;
+  justify-content: center;
+  padding-top: 5px;
+  pointer-events: none;
+}
+#barHint .surface {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border-radius: 12px;
+  padding: 4px 10px 4px 5px;
+  font-size: 11px;
+  line-height: 16px;
+  color: var(--color-text-2);
+  white-space: nowrap;
+  animation: barHint 2s ease both;
+}
+#barHint kbd {
+  font: inherit;
+  font-weight: 600;
+  color: var(--color-text);
+  padding: 1px 6px;
+  border-radius: 7px;
+  background: var(--color-fill);
+  box-shadow: inset 0 0 0 1px var(--color-line);
+}
+@keyframes barHint {
+  0%,
+  100% {
+    opacity: 0;
+    transform: translateY(-3px);
+  }
+  9%,
+  88% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  #barHint .surface {
+    animation: none;
+  }
+}
+#carry {
+  white-space: nowrap;
+}
+
+#sheet,
+#settings {
+  overflow: auto;
+  overscroll-behavior: contain;
+  padding: 4px 16px 16px;
+}
+#settings {
+  padding-bottom: 8px;
+}
+.paged #command {
+  display: none;
+}
+.head {
+  align-items: center;
+  background: inherit;
+  display: flex;
+  font-size: var(--size-heading);
+  font-weight: 630;
+  gap: 8px;
+  height: 46px;
+  letter-spacing: -0.012em;
+  margin-left: -8px;
+}
+.head .rnd {
+  background: none;
+}
+.head .rnd:hover {
+  background: var(--color-fill);
+}
+.reply {
+  line-height: 1.45;
+  max-height: 262px;
+  overflow: auto;
+  overflow-wrap: anywhere;
+  user-select: text;
+}
+.reply > * + * {
+  margin-top: 10px;
+}
+.reply ol,
+.reply ul {
+  padding-left: 22px;
+}
+.reply li + li {
+  margin-top: 4px;
+}
+.reply a {
+  color: var(--color-ice);
+  cursor: pointer;
+}
+.cmds > div {
+  border-top: 1px solid var(--color-line);
+  display: flex;
+  font-weight: 560;
+  gap: 12px;
+  padding: 8px 0;
+}
+.cmds > div:first-child {
+  border: 0;
+}
+.cmds span {
+  color: var(--color-text-2);
+  font-size: var(--size-caption);
+  font-weight: 400;
+  margin-left: auto;
+  text-align: right;
+}
+.problem {
+  color: var(--color-warn);
+  font-size: var(--size-caption);
+  padding: 6px 0 8px;
+}
+/* Focus moves to the title when a page opens. It isn't a control. */
+.head [role="heading"]:focus {
+  outline: none;
+}
+
+/* SARA premium */
+:root{--sara-grad:linear-gradient(135deg,#7c3aed,#ec4899 55%,#f59e0b)}
+aside{background:linear-gradient(180deg,rgba(124,58,237,.16),transparent)}
+aside strong{font-size:26px;letter-spacing:2px}
+button{border-radius:14px!important}
+.primary{background:var(--sara-grad)!important;color:#fff!important;border:0!important;box-shadow:0 8px 24px rgba(236,72,153,.35)}
+article,section article{border-radius:20px!important;box-shadow:0 10px 30px rgba(0,0,0,.12)}
+.sara-orb{width:150px;height:150px;margin:8px auto 18px;border-radius:50%;background:var(--sara-grad);position:relative;box-shadow:0 20px 50px rgba(236,72,153,.45);animation:saraFloat 3s ease-in-out infinite}
+.sara-orb i{position:absolute;top:52px;width:20px;height:34px;border-radius:50%;background:#fff;animation:saraBlink 3.4s infinite}
+.sara-orb i:first-child{left:42px}.sara-orb i:last-child{right:42px}
+.sara-orb::after{content:"";position:absolute;left:45px;right:45px;bottom:34px;height:34px;border-bottom:8px solid #fff;border-radius:50%}
+@keyframes saraBlink{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(.08)}}
+@keyframes saraFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+.sara-settings{margin-top:10px}.sara-settings summary{cursor:pointer;padding:10px;font-weight:600}
+/* SARA v3 logo */
+#command img{border-radius:50%}
+/* SARA v4 animated eyes (Ask SARA icon) */
+.sara-eyes{-webkit-app-region:drag;flex:none;width:28px;height:28px;border-radius:50%;background:var(--sara-grad);position:relative;box-shadow:0 4px 14px rgba(236,72,153,.45)}
+.sara-eyes i{position:absolute;top:9px;width:5px;height:8px;border-radius:50%;background:#fff;animation:saraEyeBlink 3.4s infinite;transition:transform .25s}
+.sara-eyes i:first-child{left:8px}.sara-eyes i:last-child{right:8px}
+.sara-eyes::after{content:"";position:absolute;left:9px;right:9px;bottom:5px;height:7px;border-bottom:2px solid #fff;border-radius:50%}
+@keyframes saraEyeBlink{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(.1)}}
+/* Sunne par aankhein badi aur idhar-udhar dekhti hain */
+.listening .sara-eyes i{animation:saraEyeLook 1.6s ease-in-out infinite}
+@keyframes saraEyeLook{0%,100%{transform:translateX(0) scaleY(1.15)}25%{transform:translateX(-2px) scaleY(1.15)}75%{transform:translateX(2px) scaleY(1.15)}}
+.heard .sara-eyes i{animation:none;transform:scaleY(1.25)}
+@media (prefers-reduced-motion: reduce){.sara-eyes i{animation:none}}
