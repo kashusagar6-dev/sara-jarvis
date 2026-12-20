@@ -466,7 +466,7 @@ const korean = {
   "Hands-free": "핸즈프리",
   "Clicks and typing": "클릭과 입력",
   "SARA never asks. Everything you request runs automatically, and it fixes its own mistakes.":
-    "Jiwa는 묻지 않습니다. 요청한 모든 작업을 자동으로 실행하고 실수도 스스로 고칩니다.",
+    "SARA는 묻지 않습니다. 요청한 모든 작업을 자동으로 실행하고 실수도 스스로 고칩니다.",
   "A wrong click could send, buy or delete something. Stop still works at any time.":
     "잘못 클릭하면 전송, 구매 또는 삭제될 수 있습니다. 언제든지 중지할 수 있습니다.",
   "You can always say or press Stop.":
