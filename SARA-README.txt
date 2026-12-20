@@ -1,5 +1,9 @@
-SARA App v13 (Jiwa source par based, MIT license — LICENSE file dekho)
+SARA App v14
 Developer: NISHU
+
+v14 mein naya:
+- Har jagah naam SARA hai — purana naam UI se poori tarah hata diya
+- Screen par SARA v14 dikhega
 
 v13 mein naya:
 - Bar space/kata text fix: bar chauda hai, "Ask SARA" poora dikhega,
