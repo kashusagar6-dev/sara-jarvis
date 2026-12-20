@@ -16,17 +16,6 @@
 
 ---
 
-## 🎬 Demo Video
-
-[![SARA Demo — click karke video dekho](docs/screenshots/cover.jpg)](docs/demo.mp4)
-
-> Upar wali photo par click karo — poori demo video chalegi.
-> "Hey SARA, Chrome browser kholo, isme YouTube search karo" — aur SARA khud kar deti hai.
-
-![SARA demo](media/sara-demo.gif)
-
----
-
 ## ✨ SARA kya-kya karti hai?
 
 | Feature | Detail |
@@ -49,9 +38,9 @@
 |---|---|
 | ![Ask SARA bar](docs/screenshots/sara-v13-preview.png) | ![Premium Settings](docs/screenshots/sara-v10-preview.png) |
 
-| Purple HUD | Dashboard |
+| Purple HUD | SARA Cover |
 |---|---|
-| ![Purple HUD](docs/screenshots/sara-v8-hud-preview.png) | ![Dashboard](media/dashboard-dark.png) |
+| ![Purple HUD](docs/screenshots/sara-v8-hud-preview.png) | <img src="docs/screenshots/cover.jpg" width="320" alt="SARA cover" /> |
 
 ---
 
