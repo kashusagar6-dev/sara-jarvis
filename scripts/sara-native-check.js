@@ -80,13 +80,13 @@ app
       );
       safe();
       assert(onPoint());
-      driver.type("JIWA42");
+      driver.type("SARA42");
       await wait(150);
       assert.equal(
         await win.webContents.executeJavaScript(
           "document.getElementById('probe').value",
         ),
-        "JIWA42",
+        "SARA42",
       );
       console.log(
         "Native move, click, focus and Unicode input passed on own temporary test field.",
