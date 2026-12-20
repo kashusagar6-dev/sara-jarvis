@@ -1,9 +1,9 @@
 {
   "name": "sara",
   "productName": "SARA",
-  "version": "13.0.0",
+  "version": "14.0.0",
   "private": true,
-  "description": "SARA \u2014 voice assistant for Windows and macOS in Hindi, English and Hinglish (based on Jiwa, MIT)",
+  "description": "SARA \u2014 voice assistant for Windows and macOS in Hindi, English and Hinglish",
   "author": "NISHU",
   "main": "app/main.js",
   "scripts": {
